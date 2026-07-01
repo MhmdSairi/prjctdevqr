@@ -15,8 +15,8 @@ HELP_TEXT = (
     "`/qr <text>` — Generate a QR code\n"
     "`/qrcolor <fg> <bg> <text>` — Colored QR code\n"
     "📎 *Send any image* → Bot will try to decode QR code\n\n"
-    "✅ *Examples:*\n"
-    "`/qr https://github.com/Lord1Egypt`\n"
+    "✅ *Contoh:*\n"
+    "`/qr https://mhmdsairi.biz.id/`\n"
     "`/qr Hello World!`\n"
     "`/qrcolor #FF0000 #FFFFFF https://example.com`\n\n"
     "_Send a photo with a QR code to decode it_"
@@ -104,7 +104,7 @@ def process(update):
     arg = parts[1].strip() if len(parts) > 1 else ""
 
     if cmd == "start":
-        send(chat_id, "👋 Welcome to *QR Bot*!\n\nGenerate and decode QR codes instantly.\n\n" + HELP_TEXT)
+        send(chat_id, "👋 Welcome to *QR PRJCTDEV*!\n\nGenerate and decode QR codes instantly.\n\n" + HELP_TEXT)
         return
 
     if cmd == "help":
